@@ -1,0 +1,35 @@
+dataset:
+  # test_images: data/test/images
+  # test_anns:   data/test/annotations_test.json
+  train_images: data/train/images
+  train_anns:   data/train/annotations_train.json
+  val_images:   data/val/images
+  val_anns:     data/val/annotations_val.json
+
+model:
+  num_classes: 8
+  error_classes:
+    - background
+    - broken_contour
+    - short_circuit
+    - missing_connection_dot
+    - false_connection
+    - overlapping_lines
+    - missing_neutral
+    - missing_earth
+  pretrained: true
+  model_type: fasterrcnn
+
+train:
+  device: 'cuda'
+  lr: 0.005
+  batch_size: 4
+  epochs: 25
+  output_dir: 'checkpoints'
+
+infer:
+  device: 'cuda'
+  ckpt: 'checkpoints/best.pth'
+  image_path: 'data/test/images/example.png'
+  output_path: 'outputs/result.png'
+  score_thresh: 0.5

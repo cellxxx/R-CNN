@@ -1,0 +1,32 @@
+{
+  "images": [
+    { "id": 1, "file_name": "10-24-ИОС1.1-ЭОМ_removed-01.png", "width": 1200, "height": 800 },
+    { "id": 2, "file_name": "10-24-ИОС1.1-ЭОМ_removed-02.png", "width": 1200, "height": 800 }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_name": "broken_contour",
+      "bbox": [150, 190, 150, 20]  
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_name": "short_circuit",
+      "bbox": [520, 220, 50, 50]   
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_name": "missing_connection_dot",
+      "bbox": [230, 390, 60, 60]   
+    }
+  ],
+  "categories": [
+    { "id": 0, "name": "background" },
+    { "id": 1, "name": "broken_contour" },
+    { "id": 2, "name": "short_circuit" },
+    { "id": 3, "name": "missing_connection_dot" }
+  ]
+}
